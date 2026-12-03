@@ -98,14 +98,7 @@ export function AdminDashboard({
             <BarChart3 className="w-3.5 h-3.5" />
             Reports
           </button>
-          <button
-            type="button"
-            onClick={() => onJump('settings')}
-            aria-label="Admin Settings"
-            className="min-h-[38px] min-w-[38px] rounded-xl bg-white/15 hover:bg-white/25 text-white flex items-center justify-center"
-          >
-            <Settings className="w-4 h-4" />
-          </button>
+         
         </div>
       </header>
 
