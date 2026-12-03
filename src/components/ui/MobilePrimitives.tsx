@@ -367,21 +367,7 @@ export function AndroidExpoGuideModal({
   return (
     <div className="fixed inset-0 z-50 bg-[#0A2540]/55 backdrop-blur-xs flex items-end justify-center">
       <div className="w-full bg-white rounded-t-3xl p-5 shadow-2xl border-t border-[#DCEAF4] max-h-[88%] overflow-y-auto animate-screen-in">
-        <div className="flex items-center justify-between pb-3 border-b border-[#EDF4F9]">
-          <div className="flex items-center gap-2 text-[#0D4F83]">
-            <Terminal className="w-5 h-5 text-[#1679B9]" />
-            <h3 className="text-base font-bold">React Native Expo & Android APK Source</h3>
-          </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close guide"
-            className="min-h-[44px] min-w-[44px] flex items-center justify-center rounded-xl text-[#47647B]"
-          >
-            <X className="w-5 h-5" />
-          </button>
-        </div>
-
+       
         <div className="mt-4 space-y-3 text-sm text-[#3D5B73]">
           <p className="leading-relaxed">
             The standalone React Native + Expo Router + React Native Paper + AsyncStorage Android

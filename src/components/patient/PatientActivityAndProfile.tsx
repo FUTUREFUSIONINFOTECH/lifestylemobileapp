@@ -460,20 +460,7 @@ export function ProfileTab({
         <section className="space-y-1.5">
           <p className="text-xs font-semibold text-[#47647B] px-1">App & Device</p>
           <div className="bg-white rounded-2xl border border-[#DCEAF4] divide-y divide-[#EDF4F9] overflow-hidden">
-            <button
-              type="button"
-              onClick={() => setShowExpoModal(true)}
-              className="w-full min-h-[54px] px-3.5 flex items-center gap-3 text-left hover:bg-[#F8FCFF] transition"
-            >
-              <div className="w-9 h-9 rounded-xl bg-[#F1F8FD] text-[#1679B9] flex items-center justify-center shrink-0">
-                <Terminal className="w-4 h-4" />
-              </div>
-              <div className="min-w-0 flex-1">
-                <p className="text-sm font-semibold text-[#0D4F83]">Expo Android & APK Guide</p>
-                <p className="text-[11px] text-[#47647B]">Standalone React Native build steps</p>
-              </div>
-              <ChevronRight className="w-4 h-4 text-[#94A3B8] shrink-0" />
-            </button>
+           
             <button
               type="button"
               onClick={() => setConfirmReset(true)}
