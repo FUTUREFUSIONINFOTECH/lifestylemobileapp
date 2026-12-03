@@ -98,8 +98,7 @@ export function AdminDashboard({
             <BarChart3 className="w-3.5 h-3.5" />
             Reports
           </button>
-         
-        </div>
+         </div>
       </header>
 
       <div className="px-4 pt-4 space-y-5">

@@ -331,7 +331,7 @@ export function AdminSettingsModule({
                 required
                 value={instituteName}
                 onChange={(e) => setInstituteName(e.target.value)}
-                placeholder="Diabetes Reversal Lifestyle Institute"
+                placeholder="HEALTHY LIFESTYLE INSTITUTE"
                 className="w-full min-h-[44px] px-3 rounded-xl border border-[#DCEAF4] text-sm"
               />
             </div>

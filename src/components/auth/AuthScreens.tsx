@@ -132,12 +132,12 @@ export function AuthScreens() {
           <div className="flex items-center gap-2.5 min-w-0">
             <img
               src={`${import.meta.env.BASE_URL}institute-logo.webp`}
-              alt="Diabetes Reversal Lifestyle Institute"
+              alt="HEALTHY LIFESTYLE INSTITUTE"
               className="w-10 h-10 rounded-xl object-contain border border-[#DCEAF4] shrink-0"
             />
             <div>
               <h1 className="text-base font-bold text-[#0D4F83] leading-tight">
-                Diabetes Reversal Lifestyle Institute
+                HEALTHY LIFESTYLE INSTITUTE
               </h1>
               <p className="text-xs text-[#47647B]">Android Mobile Demo Portal</p>
             </div>

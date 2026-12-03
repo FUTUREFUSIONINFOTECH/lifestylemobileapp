@@ -20,13 +20,13 @@ export function SplashScreen({ onFinish }: { onFinish: () => void }) {
       <div className="w-24 h-24 rounded-3xl bg-white shadow-lg shadow-[#1679B9]/15 border border-[#DCEAF4] p-2.5 flex items-center justify-center animate-screen-in">
         <img
           src={`${import.meta.env.BASE_URL}institute-logo.webp`}
-          alt="Diabetes Reversal Lifestyle Institute logo"
+          alt="HEALTHY LIFESTYLE INSTITUTE logo"
           className="w-full h-full object-contain rounded-2xl"
         />
       </div>
 
       <h1 className="mt-6 text-2xl font-extrabold text-[#0D4F83] tracking-tight max-w-xs">
-        Diabetes Reversal Lifestyle Institute
+        HEALTHY LIFESTYLE INSTITUTE
       </h1>
       <p className="mt-2 text-sm text-[#47647B] max-w-xs">
         Evidence-informed lifestyle education, courses, eBooks, and guided wellbeing support

@@ -38,7 +38,7 @@ export default function SplashScreen() {
           style={styles.logo}
           resizeMode="contain"
         />
-        <Text style={styles.title}>Diabetes Reversal Lifestyle Institute</Text>
+        <Text style={styles.title}>HEALTHY LIFESTYLE INSTITUTE</Text>
         <Text style={styles.subtitle}>
           Lifestyle education, guided courses, eBooks & wellbeing support
         </Text>

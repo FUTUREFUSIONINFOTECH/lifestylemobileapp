@@ -1,6 +1,6 @@
 {
-  "name": "Diabetes Reversal Lifestyle Institute",
-  "description": "Mobile healthcare education, courses, eBooks, wellness questionnaire, community, and Super Admin workspace for Diabetes Reversal Lifestyle Institute.",
+  "name": "HEALTHY LIFESTYLE INSTITUTE",
+  "description": "Mobile healthcare education, courses, eBooks, wellness questionnaire, community, and Super Admin workspace for HEALTHY LIFESTYLE INSTITUTE.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

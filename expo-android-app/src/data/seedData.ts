@@ -386,7 +386,7 @@ export const INITIAL_EXPO_DATA: AppDataState = {
     },
   ],
   settings: {
-    instituteName: 'Diabetes Reversal Lifestyle Institute',
+    instituteName: 'HEALTHY LIFESTYLE INSTITUTE',
     shortName: 'Healthy Lifestyle Institute',
     tagline: 'Evidence-informed lifestyle education and wellbeing support.',
     announcementBanner: 'New Cohort Open: Lifestyle Awareness Workshop — Enquire inside the app.',

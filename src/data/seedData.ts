@@ -34,7 +34,7 @@ export interface AppDataState {
 }
 
 export const INITIAL_SETTINGS: InstituteSettings = {
-  instituteName: 'Diabetes Reversal Lifestyle Institute',
+  instituteName: 'HEALTHY LIFESTYLE INSTITUTE',
   shortName: 'Healthy Lifestyle Institute',
   tagline: 'Evidence-informed lifestyle education, guided wellbeing programs, and holistic support.',
   announcementBanner:

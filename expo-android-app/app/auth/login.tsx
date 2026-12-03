@@ -35,7 +35,7 @@ export default function LoginScreen() {
         <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
           <View style={styles.header}>
             <Image source={require('../../assets/institute-logo.webp')} style={styles.logo} />
-            <Text style={styles.title}>Diabetes Reversal Lifestyle Institute</Text>
+            <Text style={styles.title}>HEALTHY LIFESTYLE INSTITUTE</Text>
             <Text style={styles.subtitle}>Android Mobile Demo Application</Text>
           </View>
 

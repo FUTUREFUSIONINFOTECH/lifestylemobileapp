@@ -1,6 +1,6 @@
-# Diabetes Reversal Lifestyle Institute — Android Mobile Application (React Native + Expo)
+# HEALTHY LIFESTYLE INSTITUTE — Android Mobile Application (React Native + Expo)
 
-This directory (`expo-android-app/`) contains the standalone **React Native + TypeScript + Expo + Expo Router + React Native Paper + Lucide React Native + AsyncStorage** Android mobile application for **Diabetes Reversal Lifestyle Institute**.
+This directory (`expo-android-app/`) contains the standalone **React Native + TypeScript + Expo + Expo Router + React Native Paper + Lucide React Native + AsyncStorage** Android mobile application for **HEALTHY LIFESTYLE INSTITUTE**.
 
 ## Demo Accounts
 
