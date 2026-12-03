@@ -1,0 +1,15 @@
+export const COLORS = {
+  primary: '#1679B9',
+  deepNavy: '#0D4F83',
+  mintGreen: '#10B981',
+  mintDark: '#059669',
+  skySurface: '#F1F8FD',
+  skyTint: '#EAF5FC',
+  background: '#F8FCFF',
+  white: '#FFFFFF',
+  border: '#DCEAF4',
+  ink: '#102A43',
+  muted: '#47647B',
+  danger: '#B91C1C',
+  warning: '#B45309',
+};

@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Diabetes Reversal Lifestyle Institute",
+    "slug": "diabetes-reversal-lifestyle-institute",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/institute-logo.webp",
+    "scheme": "drli",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/institute-logo.webp",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FCFF"
+    },
+    "android": {
+      "package": "com.drli.lifestyleinstitute",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/institute-logo.webp",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "INTERNET",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
